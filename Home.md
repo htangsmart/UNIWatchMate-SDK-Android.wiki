@@ -17,6 +17,7 @@ dependencies {
     implementation(name: 'lib-api-1.0.1', ext: 'aar')
     implementation(name: 'lib-interface-1.0.1', ext: 'aar')
     implementation(name: 'lib-sj-sdk-1.0.1', ext: 'aar')//
+    implementation(name: 'lib-fc-sdk-1.0.1', ext: 'aar')//
     implementation(name: 'lib_jni_opencv_1.0.1_202310091127', ext: 'aar')
     
     implementation "androidx.core:core-ktx:$core_ktx_version"
@@ -38,6 +39,7 @@ dependencies {
 lib-interface-xxx:通用SDK的接口层库，包含所有功能的接口，数据类等
 lib-api-xxx: 通用SDK的api层库，实现了lib-interface里的接口以及连接、断开连接、搜索设备等功能，是对外暴露使用的
 lib-sj-sdk-xxx: 绅聚手表的sdk，具体的实现了lib-interface接口层对应的各种功能
+lib-fc-sdk-xxx: 拓步FitCloud手表SDK，具体的实现了lib-interface接口层对应的各种功能
 lib_jni_opencv_1.0.1_202310091127: 相机控制功能中相机预览同步时使用
 lib_toolkit_v1.0.0-alpha1: Sample里使用的Ui库，非必需
 
